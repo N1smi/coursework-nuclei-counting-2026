@@ -3,3 +3,5 @@ data/
 __pycache__/
 .virtual_documents/
 *.ipynb.layout
+.venv/
+.idea/
